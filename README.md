@@ -2,7 +2,7 @@
 
 Personal portfolio for Mohamed Ezzat, independent e-commerce developer and web designer based in Cairo.
 
-**Live site:** https://mohamed-ezzat-dev.github.io/
+**Live site:** https://mohammed-ezzat-dev.github.io/
 
 A static site in plain HTML, CSS and JavaScript. It has no build step and no dependencies, and runs as-is on GitHub Pages.
 

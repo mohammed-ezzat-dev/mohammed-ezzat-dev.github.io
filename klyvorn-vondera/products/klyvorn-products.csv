@@ -1,0 +1,30 @@
+﻿SKU (كود المورد),اسم المنتج EN,اسم المنتج AR,القسم,الكوليكشن,المقاسات / الـ Variants (اتأكد),فهم الكود,ملاحظات
+WSHD-LNG,Washed Long Sleeve Tee,تيشيرت كم طويل مغسول,Apparel,T-Shirts,S-XXL؟,تخمين,LNG غالباً Long sleeve - اتأكد من المورد
+ST-OS-CRN,Standard Oversized Crewneck,سويت شيرت أوفر سايز ستاندرد,Apparel,Sweatshirts,S-XXL؟,مؤكد تقريباً,
+PRM-OS-CRN,Premium Oversized Crewneck,سويت شيرت أوفر سايز بريميوم,Apparel,Sweatshirts,S-XXL؟,مؤكد تقريباً,
+PRM-OS-HOD,Premium Oversized Hoodie,هودي أوفر سايز بريميوم,Apparel,Hoodies,S-XXL؟,مؤكد تقريباً,
+WSHD-OS-HOD,Washed Oversized Hoodie,هودي أوفر سايز مغسول,Apparel,Hoodies,S-XXL؟,مؤكد تقريباً,
+LON-OS-HOD,Longline Oversized Hoodie,هودي أوفر سايز طويل,Apparel,Hoodies,S-XXL؟,تخمين,LON غالباً Longline - اتأكد
+CRP-OS-HOD,Cropped Oversized Hoodie,هودي أوفر سايز كروب,Apparel,Hoodies,S-XL؟,مؤكد تقريباً,متكرر مرتين في القايمة
+KD-REG-HOD,Kids Regular Hoodie,هودي أطفال,Kids,Kids,مقاسات أطفال؟,مؤكد تقريباً,
+KD-REG-TSH,Kids Regular T-Shirt,تيشيرت أطفال,Kids,Kids,مقاسات أطفال؟,مؤكد تقريباً,
+REG-TSH,Regular Fit T-Shirt,تيشيرت ريجولار,Apparel,T-Shirts,S-XXL؟,مؤكد تقريباً,
+REG-LS-TSH,Regular Long Sleeve T-Shirt,تيشيرت كم طويل ريجولار,Apparel,T-Shirts,S-XXL؟,مؤكد تقريباً,
+BOU-OS-TSH,Oversized T-Shirt (BOU),تيشيرت أوفر سايز (BOU),Apparel,T-Shirts,S-XXL؟,غير معروف,BOU مش واضح (Bouclé؟ Boxy؟) - اسأل المورد
+PAR-OS-TSH,Oversized T-Shirt (PAR),تيشيرت أوفر سايز (PAR),Apparel,T-Shirts,S-XXL؟,غير معروف,PAR مش واضح - اسأل المورد
+POL-TSH,Polo Shirt,تيشيرت بولو,Apparel,T-Shirts,S-XXL؟,مؤكد تقريباً,
+WSHD-TANK-TOP-DARK GREY,Washed Tank Top - Dark Grey,تانك توب مغسول - رمادي غامق,Apparel,T-Shirts,S-XXL؟,مؤكد تقريباً,
+WSHD-PANT-DARK GREY,Washed Pants - Dark Grey,بنطلون مغسول - رمادي غامق,Apparel,Pants,S-XXL؟,مؤكد تقريباً,
+FLE-BLANKT-HOODIE-WHITE,Fleece Blanket Hoodie - White,هودي بطانية فليس - أبيض,Apparel,Hoodies,مقاس واحد؟,مؤكد تقريباً,
+CLA-CAP,Classic Cap,كاب كلاسيك,Accessories,Headwear,مقاس واحد,مؤكد تقريباً,
+WSHD-CAP,Washed Cap,كاب مغسول,Accessories,Headwear,مقاس واحد,مؤكد تقريباً,
+TRK-CAP,Trucker Cap,كاب تراكر,Accessories,Headwear,مقاس واحد,مؤكد تقريباً,
+BUCT-HAT,Bucket Hat,باكت هات,Accessories,Headwear,مقاس واحد؟,مؤكد تقريباً,
+TOT-BAG,Tote Bag,شنطة توت,Accessories,Bags,مقاس واحد,مؤكد تقريباً,
+AOP-TOT-BAG-WHITE,All-Over Print Tote Bag - White,شنطة توت مطبوعة بالكامل - أبيض,Accessories,Bags,مقاس واحد,مؤكد تقريباً,متكرر مرتين في القايمة
+"LAP-SLV-12""-WITH STRAP","Laptop Sleeve 12"" - With Strap",جراب لابتوب 12 بوصة - بحزام,Tech,Tech accessories,"12""",مؤكد تقريباً,ممكن يتعمل منتج واحد بـ Variant (بحزام / من غير)
+"LAP-SLV-12""-WITHOUT STRAP","Laptop Sleeve 12"" - Without Strap",جراب لابتوب 12 بوصة - من غير حزام,Tech,Tech accessories,"12""",مؤكد تقريباً,ممكن يتعمل منتج واحد بـ Variant (بحزام / من غير)
+"LAP-FLDR-13""/14""","Laptop Folder 13""/14""",فولدر لابتوب 13/14 بوصة,Tech,Tech accessories,"13""/14""",مؤكد تقريباً,ممكن يتعمل منتج واحد بـ Variant للمقاس مع 15.6
+"LAP-FLDR-15.6""","Laptop Folder 15.6""",فولدر لابتوب 15.6 بوصة,Tech,Tech accessories,"15.6""",مؤكد تقريباً,ممكن يتعمل منتج واحد بـ Variant للمقاس مع 13/14
+TUF-CASE-MATTE,Tough Phone Case - Matte,جراب موبايل تاف - مات,Tech,Phone cases,موديلات الموبايلات؟,مؤكد تقريباً,محتاج قايمة موديلات الموبايل من المورد
+CLA-MUG-WHITE,Classic Mug - White,مج كلاسيك - أبيض,Home,Home & mugs,مقاس واحد,مؤكد تقريباً,
